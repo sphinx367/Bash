@@ -1,0 +1,10 @@
+# Nmap 7.95 scan initiated Sat Jan  3 23:54:54 2026 as: /usr/lib/nmap/nmap --privileged -sT -p 3306 -oG MySQLscan 192.168.12.0/24
+Host: 192.168.12.1 (KVD21.lan)	Status: Up
+Host: 192.168.12.1 (KVD21.lan)	Ports: 3306/closed/tcp//mysql///
+Host: 192.168.12.154 (Galaxy-S22.lan)	Status: Up
+Host: 192.168.12.154 (Galaxy-S22.lan)	Ports: 3306/filtered/tcp//mysql///
+Host: 192.168.12.230 (DESKTOP-QHC71NP.lan)	Status: Up
+Host: 192.168.12.230 (DESKTOP-QHC71NP.lan)	Ports: 3306/filtered/tcp//mysql///
+Host: 192.168.12.244 (kali64.lan)	Status: Up
+Host: 192.168.12.244 (kali64.lan)	Ports: 3306/closed/tcp//mysql///
+# Nmap done at Sat Jan  3 23:54:57 2026 -- 256 IP addresses (4 hosts up) scanned in 2.87 seconds

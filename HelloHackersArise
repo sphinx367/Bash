@@ -1,0 +1,14 @@
+
+# source: Linux Basics for Hackers
+#!/bin/bash
+
+# first bash script (above line needed)
+# no extension needed (but .sh is customary)
+# chmod 644 def -> 755 (green filename txt color)
+# run ./filename
+# vi, vim, nano installed on Kali by defaul
+# leafpad, emacs not
+
+echo "Hello, Hackers-Arise!"
+
+
